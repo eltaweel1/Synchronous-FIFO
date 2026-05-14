@@ -1,0 +1,382 @@
+m255
+K4
+z2
+Z0 !s99 nomlopt
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+!s11f vlog 2021.1 2021.01, Jan 19 2021
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+dD:/DIGITAL/Verification/Assignments/assignment5/part3
+T_opt
+!s110 1759607400
+VhQ]TTMB[m1OlD@Bd_oaBG2
+04 3 4 work top fast 0
+=1-e4b97a688fcb-68e17a68-23-b54
+!s124 OEM100
+o-quiet -auto_acc_if_foreign -work work +acc
+Z1 tCvgOpt 0
+n@_opt
+OL;O;2021.1;73
+vFIFO
+Z2 DXx6 sv_std 3 std 0 22 9oUSJO;AeEaW`l:M@^WG92
+Z3 !s110 1759607387
+!i10b 1
+!s100 ZL2V;X7]6em_PHK24j@9E2
+IFilg7l2;HjZo00a;:Dh1a3
+S1
+Z4 dD:/DIGITAL/Verification/project fifo
+w1759604762
+8FIFO.sv
+FFIFO.sv
+!i122 70
+L0 1 177
+Z5 VDg1SIo80bB@j0V0VzS_@n1
+Z6 OL;L;2021.1;73
+r1
+!s85 0
+31
+Z7 !s108 1759607387.000000
+Z8 !s107 shared_pkg.sv|fifo_top.sv|fifo_tb.sv|fifo_monitor.sv|fifo_if.sv|FIFO_transaction_pkg.sv|FIFO_scoreboard_pkg.sv|FIFO_coverage_pkg.sv|FIFO.sv|
+Z9 !s90 -reportprogress|300|+define+SIM|FIFO.sv|FIFO_coverage_pkg.sv|FIFO_scoreboard_pkg.sv|FIFO_transaction_pkg.sv|fifo_if.sv|fifo_monitor.sv|fifo_tb.sv|fifo_top.sv|shared_pkg.sv|+cover|
+!i113 0
+Z10 !s102 +cover
+Z11 o+cover -L mtiAvm -L mtiRnm -L mtiOvm -L mtiUvm -L mtiUPF -L infact
+Z12 !s92 +define+SIM +cover -L mtiAvm -L mtiRnm -L mtiOvm -L mtiUvm -L mtiUPF -L infact
+R1
+n@f@i@f@o
+XFIFO_coverage_pkg
+R2
+Z13 DXx4 work 20 FIFO_transaction_pkg 0 22 TjK0A7XlN2a9lm7f@0@B?2
+R3
+!i10b 1
+!s100 _:AnEAA?n>MiK^R3<1z`n0
+I`Ai3]zC<BbJ=A_;NnAaDB3
+S1
+R4
+w1759606860
+8FIFO_coverage_pkg.sv
+FFIFO_coverage_pkg.sv
+!i122 70
+Z14 L0 1 0
+V`Ai3]zC<BbJ=A_;NnAaDB3
+R6
+r1
+!s85 0
+31
+R7
+R8
+R9
+!i113 0
+R10
+R11
+R12
+R1
+n@f@i@f@o_coverage_pkg
+Yfifo_if
+R2
+R3
+!i10b 1
+!s100 >7nUGfUaB0B;`PJB0[;Hn0
+IB;C17e6_1kH2=OaG12HX>1
+S1
+R4
+w1759333062
+8fifo_if.sv
+Ffifo_if.sv
+!i122 70
+R14
+R5
+R6
+r1
+!s85 0
+31
+R7
+R8
+R9
+!i113 0
+R10
+R11
+R12
+R1
+vfifo_monitor
+R2
+R2
+Z15 DXx4 work 20 FIFO_transaction_pkg 0 22 eRZ3H6W6822;CX6@TaaRf2
+Z16 DXx4 work 17 FIFO_coverage_pkg 0 22 `Ai3]zC<BbJ=A_;NnAaDB3
+Z17 DXx4 work 10 shared_pkg 0 22 InHmkBD@PT]>_2hf8geib1
+Z18 DXx4 work 19 FIFO_scoreboard_pkg 0 22 :0VRfz`2of9@z:mH[][FG0
+DXx4 work 20 fifo_monitor_sv_unit 0 22 HQ;;[@?^>;0LMLFalJ2WL1
+R3
+R5
+r1
+!s85 0
+!i10b 1
+!s100 MJAZJb0=9K<=EzmWn>Q<C1
+IJz=<^^<_F?k0_RMI=n:Ag2
+!s105 fifo_monitor_sv_unit
+S1
+R4
+Z19 w1759607082
+Z20 8fifo_monitor.sv
+Z21 Ffifo_monitor.sv
+!i122 70
+L0 6 39
+R6
+31
+R7
+R8
+R9
+!i113 0
+R10
+R11
+R12
+R1
+Xfifo_monitor_sv_unit
+R2
+R2
+R15
+R16
+R17
+R18
+R3
+VHQ;;[@?^>;0LMLFalJ2WL1
+r1
+!s85 0
+!i10b 1
+!s100 7nDbRaQ20i5l7A@=N6Q5m0
+IHQ;;[@?^>;0LMLFalJ2WL1
+!i103 1
+S1
+R4
+R19
+R20
+R21
+!i122 70
+R14
+R6
+31
+R7
+R8
+R9
+!i113 0
+R10
+R11
+R12
+R1
+XFIFO_scoreboard_pkg
+R2
+R13
+R17
+R3
+!i10b 1
+!s100 `A7Ae:RmEHlj_J]d@W8To3
+I:0VRfz`2of9@z:mH[][FG0
+S1
+R4
+w1759607018
+8FIFO_scoreboard_pkg.sv
+FFIFO_scoreboard_pkg.sv
+!i122 70
+R14
+V:0VRfz`2of9@z:mH[][FG0
+R6
+r1
+!s85 0
+31
+R7
+R8
+R9
+!i113 0
+R10
+R11
+R12
+R1
+n@f@i@f@o_scoreboard_pkg
+vfifo_tb
+R2
+R2
+R15
+R17
+DXx4 work 15 fifo_tb_sv_unit 0 22 L8oE__l72b:<D3E;RZo;V2
+R3
+R5
+r1
+!s85 0
+!i10b 1
+!s100 9K:ledFle;X6d@Wd@<KKi0
+I=7HJ:<Lj`8j4>]7PW<9923
+!s105 fifo_tb_sv_unit
+S1
+R4
+Z22 w1759607044
+Z23 8fifo_tb.sv
+Z24 Ffifo_tb.sv
+!i122 70
+L0 4 23
+R6
+31
+R7
+R8
+R9
+!i113 0
+R10
+R11
+R12
+R1
+Xfifo_tb_sv_unit
+R2
+R2
+R15
+R17
+R3
+VL8oE__l72b:<D3E;RZo;V2
+r1
+!s85 0
+!i10b 1
+!s100 6@2R@i_U6Vhla6F0NX6Sd2
+IL8oE__l72b:<D3E;RZo;V2
+!i103 1
+S1
+R4
+R22
+R23
+R24
+!i122 70
+R14
+R6
+31
+R7
+R8
+R9
+!i113 0
+R10
+R11
+R12
+R1
+XFIFO_transaction_pkg
+R2
+R3
+!i10b 1
+!s100 IYAd7b]oSELE_n3TPaE3K0
+IeRZ3H6W6822;CX6@TaaRf2
+S1
+R4
+w1759606744
+8FIFO_transaction_pkg.sv
+FFIFO_transaction_pkg.sv
+!i122 70
+R14
+VeRZ3H6W6822;CX6@TaaRf2
+R6
+r1
+!s85 0
+31
+R7
+R8
+R9
+!i113 0
+R10
+R11
+R12
+R1
+n@f@i@f@o_transaction_pkg
+Xshared_pkg
+R2
+R3
+!i10b 1
+!s100 <0]S1EmS6C39<Sm2Dg]_63
+IInHmkBD@PT]>_2hf8geib1
+S1
+R4
+w1759191990
+8shared_pkg.sv
+Fshared_pkg.sv
+!i122 70
+R14
+VInHmkBD@PT]>_2hf8geib1
+R6
+r1
+!s85 0
+31
+R7
+R8
+R9
+!i113 0
+R10
+R11
+R12
+R1
+vtop
+R2
+R3
+!i10b 1
+!s100 24<]T2Jjn1Zmg@Z]PGRV80
+IffO_Mk?H;_:XkkRhJG8lh3
+S1
+R4
+w1759190511
+8fifo_top.sv
+Ffifo_top.sv
+!i122 70
+L0 1 11
+R5
+R6
+r1
+!s85 0
+31
+R7
+R8
+R9
+!i113 0
+R10
+R11
+R12
+R1
